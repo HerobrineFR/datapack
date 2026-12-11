@@ -3,8 +3,8 @@
     "minecraft:visual/block_light_tint": 25492,
     "minecraft:visual/water_fog_color": 1091275
   },
-  "temperature": 0,
-  "downfall": 0,
+  "temperature": -1,
+  "downfall": 1,
   "has_precipitation": false,
   "effects": {
     "water_color": 5104127,
