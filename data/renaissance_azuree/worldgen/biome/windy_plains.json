@@ -1,0 +1,16 @@
+{
+  "attributes": {},
+  "temperature": 0,
+  "downfall": 0,
+  "has_precipitation": false,
+  "effects": {
+    "water_color": 5471724,
+    "grass_color": 14139219,
+    "foliage_color": 11374375,
+    "dry_foliage_color": 11374375
+  },
+  "spawners": {},
+  "spawn_costs": {},
+  "carvers": [],
+  "features": []
+}
